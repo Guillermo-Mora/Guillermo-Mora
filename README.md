@@ -1,7 +1,6 @@
 <div align="center">
 
   <img src="logoPersonalImage.png" alt="Guillermo Mora Mortes" width="104" />
-
   <h1>Guillermo Mora Mortes</h1>
 
   <a href="https://guillermo-mora.github.io/"><strong>Portfolio</strong></a> ·
