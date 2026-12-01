@@ -1,11 +1,12 @@
 <div align="center">
 
-  <img src="logoPersonalImage.png" alt="Guillermo Mora Mortes" width="104" />
-  <h1>Guillermo Mora Mortes</h1>
+<img src="logoPersonalImage.png" alt="Guillermo Mora Mortes" width="128" />
 
-  <a href="https://guillermo-mora.github.io/"><strong>Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/guillermo-mora-mortes-b071a034a/"><strong>LinkedIn</strong></a> ·
-  <a href="mailto:guillermomora@tutamail.com"><strong>Email</strong></a>
+<h1>Guillermo Mora Mortes</h1>
+
+<a href="https://guillermo-mora.github.io/"><strong>Portfolio</strong></a> ·
+<a href="https://www.linkedin.com/in/guillermo-mora-mortes-b071a034a/"><strong>LinkedIn</strong></a> ·
+<a href="mailto:guillermomora@tutamail.com"><strong>Email</strong></a>
 
 </div>
 
