@@ -4,8 +4,8 @@
 
 <h1>Guillermo Mora Mortes</h1>
 
-<a href="https://guillermo-mora.github.io/"><strong>Portfolio</strong></a> ·
-<a href="https://www.linkedin.com/in/guillermo-mora-mortes-b071a034a/"><strong>LinkedIn</strong></a> ·
+<a href="https://guillermo-mora.github.io/" target="_blank"><strong>Portfolio</strong></a> ·
+<a href="https://www.linkedin.com/in/guillermo-mora-mortes-b071a034a/" target="_blank"><strong>LinkedIn</strong></a> ·
 <a href="mailto:guillermomora@tutamail.com"><strong>Email</strong></a>
 
 </div>
