@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Guillermo-Mora/Guillermo-Mora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="logoPersonalImage.png" alt="Guillermo Mora Mortes" width="104" />
 
-Here are some ideas to get you started:
+  <h1>Guillermo Mora Mortes</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <a href="https://guillermo-mora.github.io/"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/guillermo-mora-mortes-b071a034a/"><strong>LinkedIn</strong></a> ·
+  <a href="mailto:guillermomora@tutamail.com"><strong>Email</strong></a>
+
+</div>
+
+---
+
+<img src="Android_logo.webp" alt="Android" width="22" align="absmiddle" /> Hi, I'm Guillermo — a native Android developer based in Valencia, looking for an Android role while continuing to learn and build on my own.<br />
+Open-source contributor to **Pachli** (Android Mastodon client under the Nivenly Foundation).
